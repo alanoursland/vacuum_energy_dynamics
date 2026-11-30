@@ -1,6 +1,6 @@
 # 6. Michell's radius and the Painlevé–Gullstrand condition
 
-In 1784, Michell set the Newtonian escape speed $\tfrac{1}{2}v^2 = GM/r$ equal to $c$ and obtained $r = 2GM/c^2 = r_s$ (Laplace, 1799). Because the argument uses nonrelativistic kinetic energy at $v = c$ and produces neither a spacetime metric nor a horizon, it cannot derive the Schwarzschild solution. Dimensional analysis alone, however, explains only the scaling $GM/c^2$, not the exact factor of 2. Writing our one-parameter family in Painlevé–Gullstrand coordinates resolves the puzzle cleanly: every member admits a flat-slice representation, but only Schwarzschild ($\lambda = -1$) matches the Newtonian infall profile at *every* radius.
+In 1784, Michell set the Newtonian escape speed $\tfrac{1}{2}v^2 = GM/r$ equal to $c$ and obtained, in modern notation, $r = 2GM/c^2 = r_s$ (Michell, 1784; independently Laplace, 1799). Because the argument uses nonrelativistic kinetic energy at $v = c$ and produces neither a spacetime metric nor a horizon, it cannot derive the Schwarzschild solution. Dimensional analysis alone, however, explains only the scaling $GM/c^2$, not the exact factor of 2. Writing our one-parameter family in Painlevé–Gullstrand coordinates—and connecting it to the vacuum identity of Sec. 2.4—resolves the puzzle cleanly: every member admits a flat-slice representation, but only Schwarzschild ($\lambda = -1$) matches the Newtonian infall profile at *every* radius.
 
 Throughout this section we work on the static branch $A > 0$. For Schwarzschild specifically, the resulting coordinates extend smoothly across $A = 0$.
 
@@ -16,7 +16,7 @@ ds^2 = -c^2 dT^2 + \bigl[dr + v(r)\,dT\bigr]^2 + r^2 d\Omega^2, \qquad v(r) \equ
 $$
 Expanding the square gives $ds^2 = -(c^2 - v^2)dT^2 + 2v\,dr\,dT + dr^2 + r^2 d\Omega^2$. On any slice of constant $T$, the spatial metric is flat Euclidean space, $d\ell^2 = dr^2 + r^2 d\Omega^2$. The spacetime curvature has not disappeared; it has been moved into the off-diagonal term $2v\,dr\,dT$, which tilts the radial light cones. Following Hamilton and Lisle (2008), $v(r)$ is often visualized as a "river velocity," though it represents a coordinate shift rather than the flow of a material medium.
 
-For our one-parameter family, every member takes this exact flat-slice form with shift profile
+For our one-parameter family, $0 < A_\lambda(r) < 1$ holds throughout the entire static branch for every $\lambda$ (for $\lambda > 0$, base $> 1$ and exponent $< 0$; for $\lambda = 0$, $e^{-x} < 1$; for $\lambda < 0$ and $r > r_0$, $0 < \text{base} < 1$ and exponent $> 0$). Consequently, $v_\lambda(r)$ is strictly real everywhere on the static exterior:
 $$
 v_\lambda(r) = c\sqrt{1 - \left(1 + \lambda\frac{r_s}{r}\right)^{-1/\lambda}}.
 $$
@@ -40,11 +40,11 @@ $$
 $$
 The outward branch satisfies $(dr/dT)_{\rm out} = c - v$. Where $v = c$, outgoing light hangs stationary at fixed $r$; for $v > c$, even outward-aimed rays move inward ($dr/dT < 0$). That causal trapping comes entirely from the relativistic mixed term $2v\,dr\,dT$, not from Newtonian mechanics.
 
-For the selected Schwarzschild member ($\lambda = -1$), we have $v^2 = 2GM/r$ identically, so $v = c$ occurs at $r = 2GM/c^2 = r_s$. The valid logical chain therefore runs in one direction:
+For the selected Schwarzschild member ($\lambda = -1$), we have $v^2 = 2GM/r$ identically, so $v = c$ occurs at $r = 2GM/c^2 = r_s$. Why is that agreement exact? Weak-field observations cannot account for an exact factor of 2, since they bound $\lambda$ only to $|\lambda + 1| \lesssim 10^{-4}$. The exactness comes directly from the vacuum field dynamics of Sec. 2.4: when $AB = 1$, the mixed Ricci component satisfies $R^t{}_t = -\tfrac{1}{2}\Delta A$, so the vacuum $tt$-equation is *linear* in $A$ in areal coordinates. Demanding exact Newtonian infall, $\Delta(1 - A) = 0$, is therefore that same vacuum equation. The valid logical chain runs in one direction:
 $$
-\text{dynamics or observation} \;\longrightarrow\; \lambda = -1 \;\longrightarrow\; v^2 = \frac{2GM}{r} \;\longrightarrow\; \bigl(v = c \text{ at } r = r_s\bigr).
+\text{vacuum dynamics } (R^t{}_t = -\tfrac{1}{2}\Delta A = 0) \;\longrightarrow\; \lambda = -1 \;\longrightarrow\; v^2 = \frac{2GM}{r} \;\longrightarrow\; \bigl(v = c \text{ at } r = r_s\bigr).
 $$
-Notice why $A = 1 - r_s/r$ alone is not enough. Pairing $g_{tt} = -(1 - r_s/r)c^2$ with a static Euclidean spatial metric (no mixed term) gives $\gamma = 0$ and only half the observed light deflection. Flat Painlevé–Gullstrand slices avoid that failure because the mixed term $2v\,dr\,dT$ carries the remaining geometry. Michell's equation hits the exact horizon radius not because Newtonian escape velocity derives the metric, but because the already-selected Schwarzschild geometry happens to make the Painlevé–Gullstrand shift take the exact Newtonian form.
+This directly explains Visser's (2005) "unexplained agreement": Michell's factor of 2 is exact because the vacuum Einstein $tt$-equation happens to coincide with the flat radial Laplace equation for $g_{tt}$ in this representation. Notice also why $A = 1 - r_s/r$ alone is not enough. Pairing $g_{tt} = -(1 - r_s/r)c^2$ with a static Euclidean spatial metric (no mixed term) gives $\gamma = 0$ and only half the observed light deflection. Flat Painlevé–Gullstrand slices avoid that failure because the mixed term $2v\,dr\,dT$ carries the remaining geometry.
 
 ![Figure 3](../md_v2/figure_3_river_ledger.png)
 

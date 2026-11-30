@@ -26,11 +26,15 @@ We abstract three recurring ingredients from static energy-accounting derivation
 
 - **(I4) Constant nonlinear coefficient.** Conditions (I1)–(I3) still allow an arbitrary monotonic function $V(A)$. To obtain a definite class, we rewrite the flux law in the logarithmic variable $s \equiv \ln A$ and require the coefficient of the resulting $(s')^2$ term to be a constant $\lambda$, rather than a function of field strength. Zero nonlinearity ($\lambda = 0$) is explicitly permitted.
 
-## 2.2 Why the logarithmic variable is natural
+## 2.2 Equivalence of (I4) and clock-rescaling invariance
 
 Setting $s(r) \equiv \ln A(r)$ gives $A = e^s$ and $B = e^{-s}$, with weak-field behavior $s = 2\Phi/c^2 + O(x^2) = -x + O(x^2)$.
 
-Using $s = \ln A$ in (I4) is not merely a convenience. Under a global rescaling of the coordinate clock, $t \to \alpha t$, the metric function rescales multiplicatively ($A \to \alpha^2 A$), whereas $s$ shifts additively ($s \to s + 2\ln\alpha$). Consequently, $s'$ and $\Delta s$ are invariant under constant clock rescalings. Up to affine redefinition, $s = \ln A$ is the unique metric variable in which a constant-coefficient quadratic closure $\Delta s = \lambda(s')^2$ respects constant rescalings of time.
+Imposing (I4) in $s = \ln A$ is not an arbitrary closure choice; it is equivalent to a symmetry of the flux law. Under a constant rescaling of the time coordinate, $t \to \alpha t$ ($\alpha > 0$), the metric coefficient scales as $A \to \alpha^2 A$. Require the flux law (I2) to be covariant under this rescaling: whenever $V(A(r))$ is harmonic ($\Delta V = 0$), $V(\alpha^2 A(r))$ must be harmonic too. Writing $V(\alpha^2 A) = \psi_\alpha(V(A))$, the chain rule gives $\Delta \psi_\alpha(V) = \psi_\alpha''(V)(V')^2$, which vanishes for all nonconstant harmonic $V$ if and only if $\psi_\alpha$ is affine:
+$$
+V(\alpha^2 A) = \mu(\alpha)\,V(A) + \nu(\alpha) \qquad (\alpha > 0).
+$$
+In terms of $F(s) \equiv V(e^s)$ and $\sigma \equiv 2\ln\alpha$, this reads $F(s + \sigma) = \tilde\mu(\sigma)\,F(s) + \tilde\nu(\sigma)$ for all real $s$ and $\sigma$, where $\tilde\mu(\sigma) \equiv \mu(e^{\sigma/2})$ and $\tilde\nu(\sigma) \equiv \nu(e^{\sigma/2})$. Differentiating twice in $s$ eliminates $\tilde\mu$ and $\tilde\nu$, yielding $F''(s+\sigma)/F'(s+\sigma) = F''(s)/F'(s)$ identically. Thus $-F''(s)/F'(s) = \lambda$ must be constant—which is precisely (I4). Conversely, for every constant $\lambda$, the resulting variable $V$ (affine in $A^{-\lambda}$ or $\ln A$) transforms affinely under $A \to \alpha^2 A$, preserving $\Delta V = 0$. Assumption (I4) is therefore equivalent to invariance of the flux law under constant rescalings of time.
 
 ## 2.3 Closure and classification theorem
 

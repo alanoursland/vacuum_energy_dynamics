@@ -15,7 +15,7 @@ We isolate four conditions on a static, spherically symmetric, asymptotically fl
 3. **(I3)** the reciprocal relation $g_{tt}g_{rr} = -1$, i.e., $A(r)B(r) = 1$;
 4. **(I4)** a constant nonlinear coefficient when the flux law is rewritten in the logarithmic variable $s = \ln A$.
 
-Without (I4), conditions (I1)–(I3) leave arbitrary functional freedom in the choice of potential variable $V(A)$. Imposing (I4) in $s = \ln A$ is singled out by invariance under constant clock rescalings $t \to \alpha t$. Together, the four assumptions are equivalent to a complete one-parameter metric family,
+Without (I4), conditions (I1)–(I3) leave arbitrary functional freedom in the choice of potential variable $V(A)$. As Sec. 2.2 shows, (I4) is equivalent to requiring that the flux law (I2) remain invariant under constant clock rescalings $t \to \alpha t$. Together, the four assumptions are equivalent to a complete one-parameter metric family,
 $$
 A_\lambda(r) = \left(1 + \lambda\frac{r_s}{r}\right)^{-1/\lambda}, \qquad B_\lambda(r) = A_\lambda(r)^{-1},
 $$

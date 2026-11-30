@@ -3,6 +3,7 @@
 Master database: `paper_brainstorming/paper_10_references.bib` (resolve remaining `VERIFY` fields before final journal submission).
 
 - Alley, C. O., and Yilmaz, H., "Refutation of C. W. Misner's claims in his article 'Yilmaz cancels Newton'," Nuovo Cimento B **114**, 1087–1098 (1999). [`alley1999refutation`, spot-check at proof]
+- Bertotti, B., Iess, L., and Tortora, P., "A test of general relativity using radio links with the Cassini spacecraft," Nature **425**, 374–376 (2003). [`bertotti2003cassini`]
 - Casadio, R., Lenzi, M., and Micu, O., "Bootstrapping Newtonian gravity," Phys. Rev. D **98**, 104016 (2018). [`casadio2018bootstrapping`]
 - Casadio, R., Giusti, A., Kuntz, I., and Neri, G., "Effective metric outside bootstrapped Newtonian sources," Phys. Rev. D **103**, 064001 (2021). [`casadio2021effective`]
 - Cuzinatto, R. R., Pimentel, B. M., and Pompeia, P. J., "Schwarzschild and de Sitter solutions from the argument by Lenz and Sommerfeld," Am. J. Phys. **79**, 662–667 (2011). [`cuzinatto2011lenz`]

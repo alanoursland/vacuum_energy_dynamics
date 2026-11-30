@@ -1,6 +1,6 @@
 # 4. Static energy accounting and a conditional bound
 
-Because assumptions (I1)–(I4) leave $\lambda$ free, a natural impulse is to fix it by demanding that gravitational field energy gravitate with the same universal coupling as matter. That principle is tested experimentally by the Nordtvedt effect (Nordtvedt, 1968; Williams, Turyshev, and Boggs, 2004). Here we show why the strategy fails in static bookkeeping. Reading an energy density straight off the nonlinear flux equation is circular. Anchoring the ledger instead to the operational work needed to assemble two concentric shells traps all natural gradient-local conventions inside $\lambda \in [-\tfrac{1}{4}, \tfrac{1}{4}]$, excluding Schwarzschild ($\lambda = -1$).
+Because assumptions (I1)–(I4) leave $\lambda$ free, a natural impulse is to fix it by demanding that gravitational field energy gravitate with the same universal coupling as matter. That principle is tested experimentally by the Nordtvedt effect (Nordtvedt, 1968; Williams, Turyshev, and Boggs, 2004). Indeed, when implemented through conservative PPN dynamics (Sec. 5), the Nordtvedt parameter $\eta_N = 4\beta - \gamma - 3 = 4(\lambda + 1)$ vanishes uniquely at $\lambda = -1$. What fails here is not universal coupling itself, but its static gradient-local implementation. Reading an energy density straight off the nonlinear flux equation is circular. Anchoring a gradient-local ledger instead to the operational assembly work of two concentric shells traps all pure energy-density conventions inside $\lambda \in [-\tfrac{1}{4}, \tfrac{1}{4}]$, excluding Schwarzschild.
 
 ## 4.1 Circularity of reading energy off the field equation
 
@@ -55,7 +55,7 @@ The midpoint $f = \tfrac{1}{2}$ recovers the standard Newtonian matter-supported
 
 > **Conditional static-accounting bound.** Under the family of Sec. 2, the gradient-local density $u_{\rm field} = \lambda c^4|\nabla s|^2/(8\pi G)$, a convex matter convention $E_{\rm matter,cross} = -2fW_0$ ($0 \le f \le 1$), and the invariant assembly energy $E_{\rm int} = -W_0$, the parameter satisfies $\lambda = (2f - 1)/4 \in [-\tfrac{1}{4}, \tfrac{1}{4}]$. In particular, Schwarzschild ($\lambda = -1$) is excluded.
 
-Crucially, the restriction $0 \le f \le 1$ is a modeling assumption, not a consequence of energy conservation. Schwarzschild satisfies the exact same invariant budget $E_{\rm int} = -W_0$, but at $f = -\tfrac{3}{2}$. It assigns $E_{\rm field,cross} = -4W_0$ to the field and $E_{\rm matter,cross} = +3W_0$ to matter, so that $+3W_0 - 4W_0 = -W_0$.
+Crucially, the restriction $0 \le f \le 1$ is a modeling assumption, not a consequence of energy conservation. Schwarzschild satisfies the exact same invariant budget $E_{\rm int} = -W_0$, but at $f = -\tfrac{3}{2}$. It assigns $E_{\rm field,cross} = -4W_0$ to the field and $E_{\rm matter,cross} = +3W_0$ to matter, so that $+3W_0 - 4W_0 = -W_0$. Notice also a physical omission built into the $0 \le f \le 1$ endpoints: holding two rigid shells static against their mutual attraction requires internal tangential supporting stresses whose integrated trace is $O(W_0)$ by static equilibrium, and in general relativity's Tolman–Komar accounting those stresses gravitate. The bound therefore applies specifically to pure energy-density splits that omit supporting stresses.
 
 ## 4.5 The factor-of-four localization corollary
 

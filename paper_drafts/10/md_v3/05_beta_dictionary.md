@@ -36,11 +36,11 @@ Matching the $U^2$ term to $2\beta U^2$ yields $\beta = 2a_2 + 1$. Substituting 
 $$
 \beta = \lambda + 2 \qquad\Longleftrightarrow\qquad \lambda = \beta - 2.
 $$
-In particular, $\beta - 1 = \lambda + 1$. Schwarzschild ($\lambda = -1$) gives $a_2 = 0$ and $\beta = \gamma = 1$; the areal exponential ($\lambda = 0$) gives $\beta = 2$; and the reciprocal member ($\lambda = +1$) gives $\beta = 3$. This relation is exact at 1PN order, though two metrics matching at 1PN can still differ at 2PN and beyond (Damour and Esposito-Farèse, 1996).
+In particular, $\beta - 1 = \lambda + 1$. Schwarzschild ($\lambda = -1$) gives $a_2 = 0$ and $\beta = \gamma = 1$; the areal exponential ($\lambda = 0$) gives $\beta = 2$; and the reciprocal member ($\lambda = +1$) gives $\beta = 3$. Extremal Reissner–Nordström ($\lambda = -\tfrac{1}{2}$, $Q = M$) provides an independent cross-check: its standard Eddington–Robertson expansion satisfies $\beta - \gamma = Q^2/(2M^2)$, giving $\beta = \tfrac{3}{2} = \lambda + 2$. This dictionary is exact at 1PN order, though two metrics matching at 1PN can still differ at 2PN and beyond (Damour and Esposito-Farèse, 1996).
 
 ## 5.2 Classical tests and Mercury's perihelion
 
-Because every member has $A_\lambda = 1 - x + O(x^2)$ and $\gamma = 1$, leading gravitational redshift, light deflection, and Shapiro radar time delay cannot distinguish between different values of $\lambda$. (Higher-order 2PN propagation effects do carry $\lambda$-dependence, as analyzed in Damour and Esposito-Farèse, 1996.)
+Because every member has $A_\lambda = 1 - x + O(x^2)$ and $\gamma = 1$, leading gravitational redshift, light deflection, and Shapiro radar time delay cannot distinguish between different values of $\lambda$. (Higher-order 2PN propagation effects do carry $\lambda$-dependence; see Damour and Esposito-Farèse, 1996, for the 2PN framework.)
 
 Perihelion precession is the classic 1PN test that sees $\beta$. In a conservative metric theory without preferred-frame or preferred-location effects, the anomalous perihelion advance relative to general relativity scales by $(2 + 2\gamma - \beta)/3$. Substituting $\gamma = 1$ and $\beta = \lambda + 2$ gives the precession factor
 $$
@@ -62,7 +62,7 @@ Every listed non-Schwarzschild member fails Mercury's precession. In particular,
 
 ## 5.3 Modern solar-system bounds and the zero threshold $\beta < 2$
 
-Because $\lambda + 1 = \beta - 1$, solar-system measurements of $\beta$ constrain $\lambda$ directly. Lunar laser ranging combined with the Cassini $\gamma$ bound gives $\beta - 1 = (1.2 \pm 1.1) \times 10^{-4}$ (Williams, Turyshev, and Boggs, 2004), while the INPOP20a planetary ephemeris reports a conservative acceptance bound $|\beta - 1| \lesssim 7.2 \times 10^{-5}$ (Fienga et al., 2022). Two caveats apply: the LLR constraint relies on the restricted Nordtvedt relation $\eta_N = 4\beta - \gamma - 3$ (which our one-body exterior does not by itself derive), and the INPOP20a figure is an acceptance bound rather than a formal Gaussian error bar. Used strictly at order-of-magnitude precision, these bounds give
+Because $\lambda + 1 = \beta - 1$, solar-system measurements of $\beta$ constrain $\lambda$ directly. Lunar laser ranging combined with the Cassini $\gamma$ bound (Bertotti, Iess, and Tortora, 2003) gives $\beta - 1 = (1.2 \pm 1.1) \times 10^{-4}$ (Williams, Turyshev, and Boggs, 2004). Independently, the INPOP20a planetary ephemeris reports a conservative acceptance bound $|\beta - 1| \lesssim 7.2 \times 10^{-5}$ (Fienga et al., 2022). Two caveats apply: the LLR constraint relies on the restricted Nordtvedt relation $\eta_N = 4\beta - \gamma - 3$ (which our one-body exterior does not by itself derive), whereas INPOP20a avoids that assumption via orbital dynamics but quotes an acceptance bound rather than a formal Gaussian error bar. Used strictly at order-of-magnitude precision, these bounds give
 $$
 |\lambda + 1| \lesssim 10^{-4},
 $$
