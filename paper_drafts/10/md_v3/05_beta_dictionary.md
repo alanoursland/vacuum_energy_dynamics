@@ -36,7 +36,11 @@ Matching the $U^2$ term to $2\beta U^2$ yields $\beta = 2a_2 + 1$. Substituting 
 $$
 \beta = \lambda + 2 \qquad\Longleftrightarrow\qquad \lambda = \beta - 2.
 $$
-In particular, $\beta - 1 = \lambda + 1$. Schwarzschild ($\lambda = -1$) gives $a_2 = 0$ and $\beta = \gamma = 1$; the areal exponential ($\lambda = 0$) gives $\beta = 2$; and the reciprocal member ($\lambda = +1$) gives $\beta = 3$. Extremal Reissner–Nordström ($\lambda = -\tfrac{1}{2}$, $Q = M$) provides an independent cross-check: its standard Eddington–Robertson expansion satisfies $\beta - \gamma = Q^2/(2M^2)$, giving $\beta = \tfrac{3}{2} = \lambda + 2$. This dictionary is exact at 1PN order, though two metrics matching at 1PN can still differ at 2PN and beyond (Damour and Esposito-Farèse, 1996).
+In particular, $\beta - 1 = \lambda + 1$. Combining this with the exact covariant identity of Sec. 2.4 gives
+$$
+\Box s = (\beta - 1)\,\nabla_\mu s\,\nabla^\mu s,
+$$
+linking the measurable 1PN departure $\beta - 1$ directly to the coefficient of the covariant quadratic gradient term in $s = \ln A$. Schwarzschild ($\lambda = -1$) gives $a_2 = 0$, $\beta = \gamma = 1$, and $\Box s = 0$; the areal exponential ($\lambda = 0$) gives $\beta = 2$; and the reciprocal member ($\lambda = +1$) gives $\beta = 3$. Extremal Reissner–Nordström ($\lambda = -\tfrac{1}{2}$, $Q = M$) provides an independent cross-check: its standard Eddington–Robertson expansion satisfies $\beta - \gamma = Q^2/(2M^2)$, giving $\beta = \tfrac{3}{2} = \lambda + 2$. This dictionary is exact at 1PN order, though two metrics matching at 1PN can still differ at 2PN and beyond (Damour and Esposito-Farèse, 1996).
 
 ## 5.2 Classical tests and Mercury's perihelion
 

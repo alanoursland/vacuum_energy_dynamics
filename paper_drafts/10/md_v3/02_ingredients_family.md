@@ -30,11 +30,11 @@ We abstract three recurring ingredients from static energy-accounting derivation
 
 Setting $s(r) \equiv \ln A(r)$ gives $A = e^s$ and $B = e^{-s}$, with weak-field behavior $s = 2\Phi/c^2 + O(x^2) = -x + O(x^2)$.
 
-Imposing (I4) in $s = \ln A$ is not an arbitrary closure choice; it is equivalent to a symmetry of the flux law. Under a constant rescaling of the time coordinate, $t \to \alpha t$ ($\alpha > 0$), the metric coefficient scales as $A \to \alpha^2 A$. Require the flux law (I2) to be covariant under this rescaling: whenever $V(A(r))$ is harmonic ($\Delta V = 0$), $V(\alpha^2 A(r))$ must be harmonic too. Writing $V(\alpha^2 A) = \psi_\alpha(V(A))$, the chain rule gives $\Delta \psi_\alpha(V) = \psi_\alpha''(V)(V')^2$, which vanishes for all nonconstant harmonic $V$ if and only if $\psi_\alpha$ is affine:
+Imposing (I4) in $s = \ln A$ is not an arbitrary closure choice; it is equivalent to a symmetry of the flux law. Under a passive constant rescaling of the time coordinate, $t_{\rm new} = \alpha t_{\rm old}$ ($\alpha > 0$), the metric coefficient rescales as $A_{\rm new} = \alpha^{-2} A_{\rm old}$. Require the flux law (I2) to be covariant under this rescaling: whenever $V(A(r))$ is harmonic ($\Delta V = 0$), $V(\alpha^{-2} A(r))$ must be harmonic too. Writing $V(\alpha^{-2} A) = \psi_\alpha(V(A))$, the chain rule gives $\Delta \psi_\alpha(V) = \psi_\alpha''(V)(V')^2$, which vanishes for all nonconstant harmonic $V$ if and only if $\psi_\alpha$ is affine:
 $$
-V(\alpha^2 A) = \mu(\alpha)\,V(A) + \nu(\alpha) \qquad (\alpha > 0).
+V(\alpha^{-2} A) = \mu(\alpha)\,V(A) + \nu(\alpha) \qquad (\alpha > 0).
 $$
-In terms of $F(s) \equiv V(e^s)$ and $\sigma \equiv 2\ln\alpha$, this reads $F(s + \sigma) = \tilde\mu(\sigma)\,F(s) + \tilde\nu(\sigma)$ for all real $s$ and $\sigma$, where $\tilde\mu(\sigma) \equiv \mu(e^{\sigma/2})$ and $\tilde\nu(\sigma) \equiv \nu(e^{\sigma/2})$. Differentiating twice in $s$ eliminates $\tilde\mu$ and $\tilde\nu$, yielding $F''(s+\sigma)/F'(s+\sigma) = F''(s)/F'(s)$ identically. Thus $-F''(s)/F'(s) = \lambda$ must be constant—which is precisely (I4). Conversely, for every constant $\lambda$, the resulting variable $V$ (affine in $A^{-\lambda}$ or $\ln A$) transforms affinely under $A \to \alpha^2 A$, preserving $\Delta V = 0$. Assumption (I4) is therefore equivalent to invariance of the flux law under constant rescalings of time.
+In terms of $F(s) \equiv V(e^s)$ and $\sigma \equiv -2\ln\alpha$, this reads $F(s + \sigma) = \tilde\mu(\sigma)\,F(s) + \tilde\nu(\sigma)$ for all real $s$ and $\sigma$, where $\tilde\mu(\sigma) \equiv \mu(e^{-\sigma/2})$ and $\tilde\nu(\sigma) \equiv \nu(e^{-\sigma/2})$. Differentiating twice in $s$ eliminates $\tilde\mu$ and $\tilde\nu$, yielding $F''(s+\sigma)/F'(s+\sigma) = F''(s)/F'(s)$ identically. Thus $-F''(s)/F'(s) = \lambda$ must be constant—which is precisely (I4). Conversely, for every constant $\lambda$, the resulting variable $V$ (affine in $A^{-\lambda}$ or $\ln A$) transforms affinely under $A \to \alpha^{-2} A$, preserving $\Delta V = 0$. Assumption (I4) is therefore equivalent to invariance of the flux law under constant rescalings of time.
 
 ## 2.3 Closure and classification theorem
 
@@ -60,11 +60,15 @@ For $\lambda = 0$, the ODE $F'' = 0$ gives $V \propto \ln A$, so $\Delta s = 0$ 
 
 Birkhoff's theorem states that static, spherically symmetric vacuum solutions of Einstein's equations are uniquely Schwarzschild. The family $A_\lambda$ does not conflict with Birkhoff because (I2) replaces $G_{\mu\nu} = 0$ with a weaker flux postulate. For $\lambda \neq -1$, computing the Einstein tensor of $(A_\lambda, A_\lambda^{-1})$ yields a nonzero effective exterior stress-energy $T^{\rm eff}_{\mu\nu} = (c^4/8\pi G)G_{\mu\nu}[A_\lambda]$.
 
-It is illuminating to see why $\lambda = -1$ alone hits vacuum general relativity. When $AB = 1$, the four-dimensional metric determinant is $\sqrt{-g} = r^2\sin\theta$ and $g^{rr} = A$. The exact covariant wave operator acting on $s = \ln A$ therefore collapses to the flat radial flux operator acting on $A$:
+It is illuminating to see why $\lambda = -1$ alone hits vacuum general relativity. When $AB = 1$, the four-dimensional metric determinant in $(t, r, \theta, \phi)$ coordinates is $\sqrt{-g} = c\,r^2\sin\theta$ and $g^{rr} = A$. The factor of $c$ cancels in the covariant d'Alembertian, so acting on $s = \ln A$ collapses $\Box$ directly to the flat radial flux operator acting on $A$:
 $$
-\Box(\ln A) = \frac{1}{\sqrt{-g}}\partial_r\!\left(\sqrt{-g}\,g^{rr}\partial_r \ln A\right) = \frac{1}{r^2}\frac{d}{dr}\!\left(r^2 A\,\frac{A'}{A}\right) = \Delta A.
+\Box s = \frac{1}{\sqrt{-g}}\partial_r\!\left(\sqrt{-g}\,g^{rr}\partial_r \ln A\right) = \frac{1}{r^2}\frac{d}{dr}\!\left(r^2 A\,\frac{A'}{A}\right) = \Delta A.
 $$
-In fact, for any metric with $AB = 1$, the mixed Ricci component satisfies $R^t{}_t = -\tfrac{1}{2}\Delta A$ identically. Thus $\lambda = -1$ is the unique member for which the coordinate-bound flux postulate $\Delta V = 0$ coincides with the covariant vacuum Einstein equation.
+Because $A = e^s$, we have $\Delta A = A[\Delta s + (s')^2]$. Combining this with our closure $\Delta s = \lambda(s')^2$ and the squared covariant gradient $\nabla_\mu s\,\nabla^\mu s = g^{rr}(s')^2 = A(s')^2$ yields an exact covariant identity across the entire family:
+$$
+\Box s = (\lambda + 1)\,\nabla_\mu s\,\nabla^\mu s.
+$$
+For any metric with $AB = 1$, the mixed Ricci component satisfies $R^t{}_t = -\tfrac{1}{2}\Delta A$ identically. Vanishing $R^t{}_t$ alone admits $A(r) = C_0 + C_1/r$ for arbitrary $C_0$, with $G^t{}_t = (C_0 - 1)/r^2$; imposing asymptotic flatness fixes $C_0 = 1$, after which all components of $R_{\mu\nu}$ vanish. Thus $\lambda = -1$ is the unique asymptotically flat member for which $\Box s = 0$ and the coordinate-bound flux postulate coincides with the full vacuum Einstein equations. Notice the contrast in representation: in flat areal coordinates Schwarzschild carries nonzero quadratic nonlinearity ($\Delta s = -(s')^2$), whereas in the spacetime wave operator that apparent self-source disappears into $\Box$.
 
 ## 2.5 Distinguished members and Shuler's parameterization
 

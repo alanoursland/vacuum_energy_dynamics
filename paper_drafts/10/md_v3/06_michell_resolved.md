@@ -14,7 +14,7 @@ Substituting this into the line element eliminates the $dr^2$ distortion and pro
 $$
 ds^2 = -c^2 dT^2 + \bigl[dr + v(r)\,dT\bigr]^2 + r^2 d\Omega^2, \qquad v(r) \equiv c\sqrt{1 - A(r)}.
 $$
-Expanding the square gives $ds^2 = -(c^2 - v^2)dT^2 + 2v\,dr\,dT + dr^2 + r^2 d\Omega^2$. On any slice of constant $T$, the spatial metric is flat Euclidean space, $d\ell^2 = dr^2 + r^2 d\Omega^2$. The spacetime curvature has not disappeared; it has been moved into the off-diagonal term $2v\,dr\,dT$, which tilts the radial light cones. Following Hamilton and Lisle (2008), $v(r)$ is often visualized as a "river velocity," though it represents a coordinate shift rather than the flow of a material medium.
+Expanding the square gives $ds^2 = -(c^2 - v^2)dT^2 + 2v\,dr\,dT + dr^2 + r^2 d\Omega^2$. On any slice of constant $T$, the intrinsic spatial metric is flat Euclidean space, $d\ell^2 = dr^2 + r^2 d\Omega^2$. The spacetime curvature has not disappeared: the slices have zero intrinsic curvature, while their extrinsic curvature—governed by the radially varying shift $v(r)$—encodes the remaining spacetime geometry and tilts the radial light cones. Following Hamilton and Lisle (2008), $v(r)$ is often visualized as a "river velocity," though it represents a coordinate shift rather than the flow of a material medium.
 
 For our one-parameter family, $0 < A_\lambda(r) < 1$ holds throughout the entire static branch for every $\lambda$ (for $\lambda > 0$, base $> 1$ and exponent $< 0$; for $\lambda = 0$, $e^{-x} < 1$; for $\lambda < 0$ and $r > r_0$, $0 < \text{base} < 1$ and exponent $> 0$). Consequently, $v_\lambda(r)$ is strictly real everywhere on the static exterior:
 $$
@@ -22,15 +22,19 @@ v_\lambda(r) = c\sqrt{1 - \left(1 + \lambda\frac{r_s}{r}\right)^{-1/\lambda}}.
 $$
 Thus the Painlevé–Gullstrand representation itself does not select a member. It simply translates the choice of $\lambda$ into the radial profile of $v_\lambda(r)$.
 
-## 6.2 Exact Newtonian infall selects $\lambda = -1$
+## 6.2 Radial free-fall geodesics and exact Newtonian infall
 
-In Newtonian gravity, a particle dropped from rest at infinity acquires speed $v_{\rm N}$ satisfying $\tfrac{1}{2}v_{\rm N}^2 = GM/r$, or $v_{\rm N}^2/c^2 = r_s/r = x$. On the metric side, the Painlevé–Gullstrand shift satisfies $v_\lambda^2/c^2 = 1 - A_\lambda(r)$.
+The shift $v_\lambda(r)$ is not merely a coordinate artifact; it is the exact radial infall speed of a free-falling test particle released from rest at infinity. For a radial timelike geodesic ($d\Omega = 0$) parameterized by proper time $\tau$, staticity supplies the conserved specific energy $A\,(dt/d\tau) = 1$ (fixed at infinity where $A \to 1$ and $dr/d\tau \to 0$). Substituting $dt/d\tau = A^{-1}$ into the four-velocity normalization $-c^2 = -Ac^2(dt/d\tau)^2 + A^{-1}(dr/d\tau)^2$ gives
+$$
+\left(\frac{dr}{d\tau}\right)^2 = c^2\bigl(1 - A(r)\bigr) = v_\lambda(r)^2,
+$$
+so on the ingoing branch $dr/d\tau = -v_\lambda(r)$. Substituting this into the Painlevé–Gullstrand differential $dT = dt + c^{-1}A^{-1}\sqrt{1 - A}\,dr$ yields $dT/d\tau = 1$. Thus $T$ coincides, up to an additive constant, with proper time along the infalling congruence for *every* member of the family.
 
-Demanding exact agreement between $v_\lambda(r)$ and $v_{\rm N}(r)$ at *every* radius requires $1 - A_\lambda(r) = r_s/r$ identically, i.e., $A_\lambda(r) = 1 - r_s/r$. Expanding $1 - A_\lambda = x - \tfrac{1}{2}(1 + \lambda)x^2 + O(x^3)$ shows the same result perturbatively: every member matches Newtonian infall at leading order ($x \ll 1$), but the quadratic and all higher corrections vanish if and only if
+In Newtonian gravity, a particle dropped from rest at infinity satisfies $\tfrac{1}{2}v_{\rm N}^2 = GM/r$, or $v_{\rm N}^2/c^2 = r_s/r = x$. Demanding exact agreement between $v_\lambda(r)$ and $v_{\rm N}(r)$ at *every* radius requires $1 - A_\lambda(r) = r_s/r$ identically, i.e., $A_\lambda(r) = 1 - r_s/r$. Expanding $1 - A_\lambda = x - \tfrac{1}{2}(1 + \lambda)x^2 + O(x^3)$ shows the same result perturbatively: every member matches Newtonian infall at leading order ($x \ll 1$), but the quadratic and all higher corrections vanish if and only if
 $$
-\lambda = -1, \qquad v_{-1}(r) = \sqrt{\frac{2GM}{r}}.
+\lambda = -1, \qquad \left(\frac{dr}{d\tau}\right)^2 = \frac{2GM}{r}.
 $$
-Imposing $v^2 = 2GM/r$ at all radii—not just asymptotically—is therefore a global slicing condition strictly stronger than the Newtonian limit. It is the hidden selecting assumption behind flat-slice heuristics such as Visser (2005) and Czerniawski (2006).
+Differentiating with respect to $\tau$ gives $d^2 r/d\tau^2 = -GM/r^2$—an exact Newtonian-form radial equation in areal radius $r$ and infaller proper time $\tau$ (for a freely falling geodesic, not a proper acceleration). Imposing $v^2 = 2GM/r$ at all radii—not just asymptotically—is therefore a global slicing condition strictly stronger than the Newtonian limit, and it is the hidden selecting assumption behind flat-slice heuristics such as Visser (2005) and Czerniawski (2006).
 
 ## 6.3 Radial light cones and the logical direction of Michell's number
 
