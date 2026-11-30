@@ -2,7 +2,7 @@
 
 The central result of this paper is that the stated static assumptions determine a complete one-parameter family rather than a unique exterior metric:
 
-[
+$$
 A_\lambda(r)
 ============
 
@@ -11,19 +11,19 @@ A_\lambda(r)
 \right)^{-1/\lambda},
 \qquad
 B_\lambda(r)=A_\lambda(r)^{-1},
-]
+$$
 
 with
 
-[
+$$
 r_s=\frac{2GM}{c^2}.
-]
+$$
 
 The assumptions recover the Schwarzschild scale and include Schwarzschild as the member
 
-[
+$$
 \lambda=-1,
-]
+$$
 
 but do not select that value.
 
@@ -48,39 +48,39 @@ These approaches have different assumptions and purposes. The field-theoretic co
 
 Section 4 examined whether a specified static matter–field assignment could supply the missing selection condition. Within the gradient-local class defined there, the two-shell calculation gives
 
-[
+$$
 \lambda=\frac{2f-1}{4},
 \qquad
 0\leq f\leq1,
-]
+$$
 
 and hence
 
-[
+$$
 -\frac14\leq\lambda\leq\frac14.
-]
+$$
 
 That interval excludes the Schwarzschild value (\lambda=-1).
 
 For the entire family, the PPN calculation gives
 
-[
+$$
 \gamma=1,
 \qquad
 \beta=\lambda+2.
-]
+$$
 
 Thus the leading spatial PPN coefficient is common to all members, while the nonlinear temporal coefficient identifies the member:
 
-[
+$$
 \lambda=\beta-2.
-]
+$$
 
 The static construction leaves (\lambda) free, while post-Newtonian measurement determines it. The observed value (\beta\simeq1) gives
 
-[
+$$
 \lambda\simeq-1.
-]
+$$
 
 The conditional static bound and the measured nonlinear metric coefficient thus provide different information about the same parameter.
 
@@ -90,7 +90,7 @@ The Painlevé–Gullstrand representation provides a precise interpretation of M
 
 For any member of the family, the static exterior may be written locally in the form
 
-[
+$$
 ds^2
 ====
 
@@ -99,47 +99,47 @@ ds^2
 \left(dr+v_\lambda(r)dT\right)^2
 +
 r^2d\Omega^2,
-]
+$$
 
 with
 
-[
+$$
 v_\lambda^2(r)
 ==============
 
 c^2\left[1-A_\lambda(r)\right].
-]
+$$
 
 The exact Newtonian infall relation
 
-[
+$$
 \frac12v^2=\frac{GM}{r}
-]
+$$
 
 requires
 
-[
+$$
 A(r)=1-\frac{r_s}{r},
-]
+$$
 
 which is precisely the Schwarzschild member (\lambda=-1).
 
 For that selected member,
 
-[
+$$
 v^2=\frac{2GM}{r}
-]
+$$
 
 holds exactly in Painlevé–Gullstrand coordinates, and the condition
 
-[
+$$
 v=c
-]
+$$
 
 occurs at
 
-[
+$$
 r=r_s.
-]
+$$
 
 Michell’s calculation therefore identifies the correct scale, while the Schwarzschild geometry explains why the Newtonian-looking relation becomes exact in this representation.

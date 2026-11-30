@@ -2,9 +2,9 @@
 
 In 1784, John Michell used Newtonian mechanics to determine the radius at which the escape velocity from a spherical body equals the speed of light. His result,
 
-[
+$$
 r=\frac{2GM}{c^2},
-]
+$$
 
 is numerically identical to the Schwarzschild radius, obtained from general relativity more than a century later. Michell’s calculation uses both the Newtonian gravitational potential and the nonrelativistic kinetic-energy formula in a regime where neither is generally valid. Describing the agreement as a cancellation of errors or a coincidence establishes that Michell did not derive a relativistic horizon, but does not account for the exact numerical coefficient.
 
@@ -21,9 +21,9 @@ We abstract three recurring ingredients from energy-accounting approaches:
 1. the Newtonian weak-field limit;
 2. the requirement that a monotonic static potential variable obey an exact vacuum Gauss law;
 3. the reciprocal condition
-   [
+   $$
    g_{tt}g_{rr}=-1;
-   ]
+   $$
 
 These ingredients still leave unrestricted functional freedom in the choice of potential variable. To obtain a definite class, we impose one additional closure condition:
 
@@ -31,40 +31,40 @@ These ingredients still leave unrestricted functional freedom in the choice of p
 
 For a static, spherically symmetric exterior, these assumptions determine the metric up to one dimensionless parameter. Writing
 
-[
+$$
 ds^2=-A_\lambda(r)c^2dt^2+B(r)dr^2+r^2d\Omega^2,
-]
+$$
 
 we obtain
 
-[
+$$
 A_\lambda(r)
 ============
 
 \left(1+\lambda\frac{r_s}{r}\right)^{-1/\lambda},
 \qquad
 B(r)=\frac{1}{A_\lambda(r)}.
-]
+$$
 
 Mathematically, (\lambda) is the constant coefficient of the squared-gradient term. Section 4 examines the additional assumptions under which it may be interpreted as a self-energy counting weight. The Schwarzschild exterior is recovered for
 
-[
+$$
 \lambda=-1,
-]
+$$
 
 for which
 
-[
+$$
 A_{-1}(r)=1-\frac{r_s}{r}.
-]
+$$
 
 Any static spherical exterior satisfying these four assumptions belongs to this one-parameter class. Assumptions (I1)–(I4) construct the family but do not select (\lambda=-1). Selection requires an additional physical, kinematic, or observational condition.
 
 All members have the same Newtonian limit and the same leading spatial PPN coefficient,
 
-[
+$$
 \gamma=1.
-]
+$$
 
 The parameter left undetermined by the assumptions appears instead in the nonlinear post-Newtonian coefficient (\beta).
 
