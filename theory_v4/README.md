@@ -1,107 +1,127 @@
-# Vacuum Energy Dynamics — `theory_v4` (Bottom-Up Sketch)
+# Vacuum Energy Dynamics — `theory_v4` (Bottom-Up Hierarchical Map)
 
-> **Status:** Architectural sketch only (no proofs migrated yet).
-> **Goal:** Rebuild the surviving core of `theory_v3` bottom-up from the smallest non-redundant axiom set, stripping out historical scaffolding and fixing three structural bugs found in `v3`.
+> **Status:** Level-0 Root + Level-1 Sector Architecture Complete (synthesizing `theory_v3` derivations `001`–`063`).
+> **Goal:** Rebuild the surviving core of `theory_v3` bottom-up from the smallest non-redundant axiom spine, strip historical scaffolding, bake in five structural corrections uncovered across `001`–`063`, and isolate the five live physics frontiers where genuine discovery or falsification can happen.
 
 ---
 
 ## 1. Design Principle
 
-`theory_v3` evolved top-down through ablative trials (derivations `001`–`055`), accumulating two overlapping axiom stacks:
+`theory_v3` evolved top-down through ablative trials (`001`–`063`), accumulating two overlapping axiom stacks:
 1. A continuum spin-2 bootstrap stack (`SR` + `P1`–`P6`, `P7′`, `P9`), and
 2. A discrete frustrated-packing + unimodular stack (`P10`, `P3`).
 
-`theory_v4` reverses the order: **start from the discrete packing microphysics that survived (`P10` + unimodular `P3`), derive the continuum unimodular GR limit downward, and demote the older `v3` postulates to theorems or limit statements.**
+`theory_v4` inverts the architecture: **start from the discrete simplicial microphysics (`A1`) plus fixed simplex measure (`A2`), derive the emergent metric, Regge–Einstein–Hilbert action, and unimodular GR limit downward, and demote all older `v3` postulates to theorems, continuum limits, or diagnostics.**
 
 ---
 
-## 2. Minimal Axiom Spine (4 Primitives + 1 Scale)
+## 2. Level-1 Directory Map
 
-| Axiom | Name | Core Statement | Replaces in `v3` |
+| Sector | Role in Hierarchy | Nodes Mapped Inside |
+|---|---|---|
+| [**`01_axioms/`**](01_axioms/README.md) | **Primitive Spine** — 4 non-redundant axioms (`A1`–`A4`), 1 empirical scale anchor (`S0`), and complete `v3 → v4` retirement ledger | `A1`–`A4`, `S0`, migration map |
+| [**`02_discrete_to_continuum/`**](02_discrete_to_continuum/README.md) | **Simplicial-to-Geometric Bridge** — Emergent rank-2 metric, frustrated Regge $\to$ EH + GHY expansion, even dispersion, amorphous glass vs. mean-field ground state, and curvature ceiling | `T01`–`T06` |
+| [**`03_unimodular_gr_limit/`**](03_unimodular_gr_limit/README.md) | **Macroscopic Gravity & Cosmology** — Unimodular Einstein equations, constant-floor sequestering, spin-2/stability/radiative cross-checks, emergent `P7′` limit, cell-creation expansion, Planck-star core placement, and Paper 10 static $\lambda$-family diagnostics | `T07`–`T11`, `L01` |
+| [**`04_predictions_and_falsifiers/`**](04_predictions_and_falsifiers/README.md) | **Audited Empirical Ledger** — 6 Tier A live-fire commitments/nulls, 2 Tier B batteries, retracted `v3` overclaims, and the 6-mechanism Kill Graveyard | `R-A1`–`R-A6`, `R-B1`–`R-B2`, `K1`–`K6` |
+| [**`05_open_frontier/`**](05_open_frontier/README.md) | **Live Research Frontiers** — The 5 coupled mathematical and GPU-computational problems beyond closed unimodular GR, ranked by information-per-compute | `F1`–`F5` |
+
+---
+
+## 3. Minimal Axiom Spine (`01_axioms/`)
+
+| ID | Name | Core Commitment | Replaces in `v3` |
 |---|---|---|---|
-| **A1** | **Frustrated Simplicial Packing** | Spacetime is a piecewise-flat 4-simplicial edge-length complex whose curvature lives on 2-hinges (triangles) as closure deficits, with smooth local per-hinge strain energy $E = \sum_h V_h f(\delta_h)$ and a frustrated flat ground state ($\Delta_0 \neq 0$, 4D $\{4,5\}$ coordination mixture). | `P1`, `P3a`, `P4`, `P10`, SR quadratic import (`K1`) |
-| **A2** | **Exact Unimodular Constraint** | The covariant 4-volume density is fixed identically: $\sqrt{-g} = \sqrt{-\bar g}$ everywhere (required because angle energies are exactly dilation-flat, leaving the volume mode unconstrained). | `P3` (cleaned up; zero leak) |
-| **A3** | **Universal Geometric Coupling** | Matter fields, clocks, and rods couple directly and universally to the packing's induced edge-length geometry, with no independent background metric. | `P2` (supplies EP + relabeling gauge invariance) |
-| **A4** | **Scoped Stationarity & Stability** | Dynamics is governed by Lorentzian action stationarity under fixed boundary/asymptotic data and fixed global datum $\Lambda$, forbidding propagating ghosts and tachyons. | `P5` (scoped against global 600-cell collapse) |
-
-**Empirical scale (1 number):** the packing scale $a$ (or equivalently $G$ via the floor–Newton lock $G^{-1} \propto f'(\Delta_0)$).
+| **`A1`** | **Frustrated Simplicial Strain Complex** | Spacetime is a piecewise-flat 4-simplicial edge-length complex $(\mathcal{K}, \{\ell_e^2\})$ of Lorentzian signature whose curvature lives on codimension-2 hinges as deficits $\delta_h$, governed by a real, smooth, finite-range local strain functional $S_{\text{vac}} = \sum_h V_h f(\delta_h)$ around non-tiling regular simplices ($\theta_d = \arccos(1/d)$, $f'(\Delta_{\text{flat}}) \neq 0$, $f''(\Delta_{\text{flat}}) > 0$). | `P1`, `P3a`, `P4`, `P10`, SR quadratic import (`K1`) |
+| **`A2`** | **Fixed Simplex Measure (Unimodular Lock)** | Elementary simplices hold a fixed characteristic scale $a$ (fixing the dilation-flat angle-energy mode); in the continuum limit, the 4-volume density is fixed identically against a fiducial measure: $\sqrt{-g} = \omega_0$ ($\kappa_{\text{unimod}} \equiv 0$). | `P3` (cleaned up; zero leak) |
+| **`A3`** | **Universal Geometric Coupling** | Matter fields couple directly and universally to the induced piecewise-flat metric $g_{ab}(X)$, with vertex relabelings acting as pure gauge redundancies. | `P2` (Equivalence Principle + `TDiff` conservation) |
+| **`A4`** | **Scoped Stationarity & Spectral Health** | Physical histories render $S_{\text{vac}} + S_{\text{matter}}$ stationary under `A2`, fixed boundary/asymptotic data, non-reversing simplex orientations ($\det G_\sigma > 0$), and ghost/tachyon-free flat perturbations. | `P5` (scoped against 600-cell collapse & mesh folding) |
+| **`S0`** | **Single Empirical Scale Anchor** | Imports one gravitational scale ($G$ or $a$) linked by the floor–Newton stiffness lock $\frac{c^4}{16\pi G} = \zeta_{\text{glass}} \frac{c_{\text{hinge}}}{a^2} f'(\Delta_{\text{flat}})$. | Newton anchor + `O-P10-1` |
 
 ---
 
-## 3. Bottom-Up Derivation Architecture
+## 4. End-to-End Dependency Architecture
 
-```text
-A1 (Simplicial Packing)
-  ├── Combinatorial metric selector: C(n+1,2) = n(n+1)/2 edges/simplex
-  │     ==> symmetric rank-2 metric per cell; no Finsler slots [v3: 049]
-  ├── Expansion-point theorem around frustrated ground state (f'(Delta_0) != 0):
-  │     E = [constant floor rho_v] + [linear Regge -> EH] + [O(a^2) R^2-class]
-  │     ==> linear curvature response & self-coupling derived [v3: 039, 040, 043]
-  │         (subsumes P9 and the Deser bootstrap)
-  ├── Vertex relabelings + Schlafli + Hartle-Sorkin
-  │     ==> discrete diffeomorphism invariance, Bianchi, GHY boundary [v3: 042]
-  ├── Real harmonic strain spectrum: D(-k) = D(k)*
-  │     ==> no linear Lorentz violation for any graph [v3: 046]
-  └── Coordination floor (>= 3 cells/hinge)
-        ==> combinatorial curvature cap R_max ~ 51.67/a^2,
-            Planck-star core r_cap = 0.406 (r_s a^2)^(1/3) [v3: 055]
+```mermaid
+flowchart TD
+    subgraph L01["01_axioms"]
+        A1["A1: Frustrated Simplicial Complex"]
+        A2["A2: Fixed Measure (Unimodular)"]
+        A3["A3: Universal Coupling"]
+        A4["A4: Scoped Stationarity"]
+        S0["S0: Scale Anchor (G <-> a)"]
+    end
 
-A1 + A2 (Exact Unimodular Constraint)
-  ├── Fixes the dilation-flat volume mode [v3: 038, 041]
-  ├── Trace-free Einstein equations + Bianchi
-  │     ==> Lambda enters as a single global integration constant [v3: 033, 034]
-  └── Constant packing floor rho_v sequestered identically [v3: 035, 038]
+    subgraph L02["02_discrete_to_continuum"]
+        T01["T01: Metric Selector (no Finsler)"]
+        T02["T02: Frustrated Expansion -> Regge + Dilation Flatness"]
+        T03["T03: EH + GHY + Discrete Bianchi + Wick Lift"]
+        T04["T04: Even Dispersion (c1 = 0) & Isotropic c"]
+        T05["T05: Ground State: Mean-Field vs. Amorphous Glass"]
+        T06["T06: Curvature Ceiling R_max ~ 51.67/a^2"]
+    end
 
-A1 + A2 + A3 + A4 (Continuum Limit: a -> 0)
-  ├── Unimodular GR: G_ab + Lambda g_ab = (8 pi G / c^4) T_ab
-  ├── Static spherical vacuum: Schwarzschild (AB = 1 recovered as a -> 0, H -> 0
-  │     limit theorem — replaces P7' as an axiom; Planck-range scalaron
-  │     l* = sqrt(6) a when f''(Delta_0) > 0) [v3: 047, 048]
-  ├── Expansion = cell creation at fixed scale a (stretch killed by Gdot/G = -H)
-  │     ==> self-funded by w = -1 floor; Gdot = 0 exactly [v3: 054]
-  └── Static P6/lambda-family bookkeeping kept as continuum diagnostics,
-        not foundational axioms.
+    subgraph L03["03_unimodular_gr_limit"]
+        T07["T07: Unimodular Einstein Eqs + Constant-Floor Sequestering"]
+        T08["T08: Spin-2 Uniqueness, No-Mining Stability & Quadrupole GW"]
+        T09["T09: Emergent P7' Limit & Planck Scalaron"]
+        T10["T10: Infall Ledger & Self-Funded Cell-Creation Expansion"]
+        T11["T11: Planck-Star Core Placement (Zero Echoes)"]
+        L1["L01: Static Lambda-Family & Accounting No-Go (Paper 10)"]
+    end
+
+    subgraph L04["04_predictions_and_falsifiers"]
+        RA["R-A1..A6: w = -1, Gdot = 0, Pure TT, No Yukawa, No Echoes, No Linear LIV"]
+        RB["R-B1..B2: Two-Face a-Lock & Defect-DM Direct-Detection Null"]
+        KG["K1..K6: Kill Graveyard"]
+    end
+
+    subgraph L05["05_open_frontier"]
+        F1["F1: Causal (3+1) Lorentzian Evolution"]
+        F2["F2: 3D/4D Amorphous Glass & Maxwell Birefringence"]
+        F3["F3: Disclination Dark Matter & Peierls-Pinning Gate"]
+        F4["F4: SM Phase Transitions & Chiral Fermion LIV"]
+        F5["F5: Capped Interior Metric & Kasner Sliver Gate"]
+    end
+
+    A1 & A4 --> T01 & T02 & T04
+    T01 & T02 --> T03
+    T02 --> T05 --> T06
+    T03 & A2 & A3 & A4 & S0 --> T07
+    T07 --> T08 --> L1
+    T07 & T02 --> T09
+    T07 & T05 --> T10
+    T07 & T06 --> T11
+    T07 & T08 & T09 & T10 & T11 & T04 --> RA & RB
+    T03 --> F1
+    T05 & T04 --> F2
+    F1 & F2 --> F3 & F5
+    T07 & T04 & F2 --> F4
+    T06 & T11 --> F5
 ```
 
 ---
 
-## 4. Three `v3` Corrections Baked In From Day One
+## 5. Five Structural `v3` Corrections Baked Into `v4`
 
-1. **Untangle $\kappa$ (fixing `v3` derivation `034` and `C5`):**
-   - Keep the **covariant unimodular scalar** $\kappa_{\rm unimod} \equiv \ln(\sqrt{-g}/\sqrt{-\bar g}) \equiv 0$ strictly separate from the **areal-coordinate product** $\kappa_{\rm areal} \equiv \tfrac12\ln(AB)$.
-   - Areal $AB - 1 = \tfrac32\Omega_m(H_0 r/c)^2$ in dust cosmology (and $AB - 1 \neq 0$ inside ordinary stars) is standard GR whenever $T^t{}_t \neq T^r{}_r$ — **not** a violation of the unimodular constraint. Treating it as a unimodular leak would multiply Planckian $\rho_v$ by $\kappa$ and break sequestering by $\sim 10^{91}$–$10^{121}$.
-   - Consequence: drop `C5` as a non-GR prediction.
-
-2. **Accurate sequestering scope (fixing `v3` prediction `B1`):**
-   - Unimodular gravity (A2) sequesters a **strictly constant** vacuum energy density (such as the flat packing floor $\rho_v$), absorbing it into the single global integration constant $\Lambda_0$.
-   - It does **not** sequester **time-dependent vacuum-energy shifts** $\Delta\rho_{\rm vac}(t)$ across Standard Model phase transitions (EW, QCD, inflation): because there is only one global integration constant across all time, a jump $\rho_1 \to \rho_2$ shifts $\Lambda_{\rm eff}$ by $\frac{8\pi G}{c^4}(\rho_2 - \rho_1)$ and gravitates normally.
-
-3. **Scope A4 against global 600-cell collapse (fixing `v3` `P5` tension):**
-   - Because $f'(\Delta_0) > 0$ and spherical curvature relieves tetrahedral frustration all the way to zero on the 600-cell (`037`), flat space is **not** an unconstrained global energy minimum over curved topologies — it is a stationary point under fixed boundary/asymptotic conditions and fixed global datum $\Lambda = 0$. A4 states this explicitly.
-
----
-
-## 5. Proposed Folder Layout for `theory_v4/`
-
-```text
-theory_v4/
-├── README.md                     # This overview & dependency map
-├── 01_axioms/                    # A1–A4 + empirical scale anchor + fences
-├── 02_discrete_to_continuum/     # 049 metric selector, 039/040/043 Regge->EH,
-│                                 # 042 Schlafli/GHY, 046 dispersion, 050/052 4D ground state
-├── 03_unimodular_gr_limit/       # Exact unimodular constraint, sequestering (corrected),
-│                                 # continuum GR recovery, P7' as (a->0, H->0) limit,
-│                                 # 054 creation expansion, 055 interior cap
-├── 04_predictions_and_falsifiers/# Clean Tier A/B/C register (with B1 & C5 corrected)
-└── 05_open_frontier/             # The 3 live physics bottlenecks only
-```
+1. **Untangle $\kappa_{\text{unimod}}$ from $\kappa_{\text{areal}}$ (fixing `v3: 033, 034, C5`):**
+   - Keeps the covariant unimodular measure $\kappa_{\text{unimod}} \equiv \ln(\sqrt{-g}/\omega_0) \equiv 0$ strictly separate from the areal-chart product $\kappa_{\text{areal}} \equiv \tfrac{1}{2}\ln(AB)$. Areal $AB - 1 = \tfrac{3}{2}\Omega_m(H_0 r/c)^2$ in dust cosmology (and $AB \neq 1$ inside stars) is standard GR stress anisotropy ($T^t{}_t \neq T^r{}_r$), not a unimodular leak (which would unsequester $10^{82}\text{–}10^{106}\text{ J/m}^3$ of the Planck floor). `C5` is removed from non-GR predictions.
+2. **Accurate Sequestering Scope (fixing `v3: B1` vs. `035`):**
+   - `A2` sequesters any **time-independent** floor density $u_{\text{floor}}$, absorbing it into the single spacetime-wide integration constant $\Lambda_0$. It does **not** automatically sequester dynamical Standard Model phase-transition steps $\Delta V_{\text{SM}}(t)$ (EW, QCD), which are routed honestly to Frontier `F4a`.
+3. **Boundary-Scoped Stationarity Against 600-Cell Collapse (fixing `v3: P5` vs. `037`):**
+   - Because spherical curvature relieves tetrahedral frustration completely on the 600-cell (`037`), flat space is a constrained stationary state under fixed asymptotic/boundary data and fixed global datum $\Lambda_0 = 0$ (`A4`), not an unconstrained global minimum over all topologies.
+4. **Amorphous Glass vs. Idealized Mean-Field Floor (integrating `v3: 050–052` with `062–063`):**
+   - `A1` no longer assumes idealized two-coordination ground states. Non-inverting periodic Delaunay relaxations (`062`, `063`) show 3D packings arrest in **isotropic amorphous glassy minima** ~220× above the `n = 5` wedge floor (~37% five-fold hinges). Bulk intensivity ($w = -1$) holds, while geometric prefactors carry an explicit amorphous renormalization factor $\zeta_{\text{glass}}$ (`T05`, `F2`).
+5. **Simplex Non-Inversion & the Sliver Gate (integrating `free_relaxation_diagnostics.md` & `055`):**
+   - Free spring relaxations (`051 E1`) inverted 44–49% of tetrahedra; `A4` enforces $\det G_\sigma > 0$ explicitly, and `F5a` tests whether `A1 + A2` energetically blocks zero-volume Kasner slivers from evading `T06`'s combinatorial curvature cap.
 
 ---
 
-## 6. The Actual Open Frontier (What Decides If `v4` Goes Beyond Unimodular GR)
+## 6. Node Naming Taxonomy Across `theory_v4/`
 
-Everything in the continuum gravitational sector is already locked to unimodular GR + $\Lambda$CDM. Only **three** genuinely open physics problems remain:
-
-1. **4D Lorentzian dynamics & isotropy** (`v3`: `O-P10-4`, `O-P10-5` phase 3): full Lorentzian initial-value formulation of the frustrated 4D $\{4,5\}$ packing and proof that bulk relaxation produces an isotropic ground state without hidden preferred-frame Lorentz violation.
-2. **Coordination-defect dark matter** (`v3`: `B2`/`C2`): mass spectrum, topological stability, and cosmological production mechanism for $n \neq \{4,5\}$ packing defects — the sole surviving candidate for a new astrophysical observable.
-3. **Standard Model vacuum interface**: how QFT zero-point energy and dynamical phase-transition shifts $\Delta\rho_{\rm vac}(t)$ couple to (or emerge from) the discrete packing without breaking the sequestering story.
+| Prefix | Meaning | Epistemic Rule |
+|---|---|---|
+| `a#_` / `s0_` | **Axioms & Scale Anchor** (`01_axioms/`) | Primitive commitments; never justified circularly from GR; carry explicit kill conditions. |
+| `t##_` | **Theorems** (`02_...`, `03_...`) | Quantitative results derived strictly from upstream `A#`/`T##` + declared non-GR math imports; backed by `vacuum_forge` scripts. |
+| `l##_` | **Diagnostic Lemmas** (`03_...`) | Continuum truncation theorems (e.g., Paper 10's $\lambda$-family) clarifying why partial assumptions underdetermine GR. |
+| `r##_` / `k##_` | **Register & Kill Graveyard** (`04_...`) | Pre-registered empirical falsifiers (`R-A#`, `R-B#`; backsolving forbidden) and permanently closed routes (`K#`). |
+| `f#_` | **Frontier Charters** (`05_open_frontier/`) | Open research problems with explicit qualification gates; quarantined from `01`–`04` until all gates pass. |
